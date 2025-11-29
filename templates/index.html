@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+
+{% block title %}Dr. Sushmita Gumber - Aryudic Specialist{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-8 mx-auto text-center">
+        <h1 style="color: white;">Welcome to Dr. Sushmita Gumber's Practice</h1>
+        <p class="lead">Specializing in Aryudic for Holistic Healing</p>
+        <div class="mt-4">
+          <a href="{{ url_for('appointment') }}" class="btn btn-primary btn-lg me-3">Book Appointment</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Introduction Section -->
+<section class="py-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6">
+        <h2>About Dr. Sushmita Gumber</h2>
+        <p>Dr. Sushmita Gumber is a highly experienced Aryudic practitioner dedicated to providing personalized,
+          holistic treatments. With years of expertise in Aryudic medicine, he has helped numerous patients achieve
+          optimal health through natural remedies.</p>
+        <p>His approach combines traditional Aryudic principles with modern understanding to address a wide range of
+          health concerns, from chronic conditions to preventive care.</p>
+        <a href="{{ url_for('about') }}" class="btn btn-primary my-2 d-flex align-items-center"
+          style="width:10rem">Learn More</a>
+      </div>
+      <div class="col-lg-6">
+        <img src="https://via.placeholder.com/400x300.png?text=Dr.+Satish+Kaushik" alt="Dr. Sushmita Gumber"
+          class="img-fluid rounded">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">Our Services</h2>
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <div class="card-body text-center">
+            <i class="fas fa-user-md fa-3x text-primary mb-3"></i>
+            <h5 class="card-title">Personalized Consultations</h5>
+            <p class="card-text">Individualized Aryudic treatments tailored to your unique health needs.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <div class="card-body text-center">
+            <i class="fas fa-hospital fa-3x text-primary mb-3"></i>
+            <h5 class="card-title">Modern Facilities</h5>
+            <p class="card-text">State-of-the-art facilities to provide the best possible care.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100">
+          <div class="card-body text-center">
+            <i class="fas fa-calendar-check fa-3x text-primary mb-3"></i>
+            <h5 class="card-title">Online Appointments</h5>
+            <p class="card-text">Convenient online booking for consultations from anywhere.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Appointment Modal -->
+<div class="modal fade" id="appointmentModal" tabindex="-1" aria-labelledby="appointmentModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="appointmentModalLabel">Book Your Appointment</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Ready to start your holistic healing journey? Book an appointment with Dr. Sushmita Gumber today!</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <a href="{{ url_for('appointment') }}" class="btn btn-primary">Book Now</a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<!-- Custom JS -->
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% endblock %}

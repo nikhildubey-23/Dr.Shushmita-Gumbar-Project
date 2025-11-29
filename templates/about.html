@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+
+{% block title %}About Dr. Sushmita Gumber - Aryudic Specialist{% endblock %}
+
+{% block content %}
+  <!-- About Section -->
+  <section class="py-5 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <img src="https://via.placeholder.com/400x300.png?text=Dr.+Sushmita+Gumber" alt="Dr. Sushmita Gumber" class="img-fluid rounded mb-4">
+        </div>
+        <div class="col-lg-6">
+          <h1>About Dr. Sushmita Gumber</h1>
+          <p>Dr. Sushmita Gumber is a dedicated Aryudic practitioner with over 15 years of experience in holistic medicine. She specializes in treating a wide range of conditions using natural remedies and personalized treatment plans.</p>
+          <h3>Qualifications</h3>
+          <ul>
+            <li>BAMS (Bachelor of Aryudic Medicine and Surgery)</li>
+            <li>MD in Aryudic</li>
+            <li>Certified in Classical Aryudic</li>
+            <li>Member of Indian Aryudic Medical Association</li>
+          </ul>
+          <h3>Experience</h3>
+          <p>With more than a decade of clinical practice, Dr. Gumber has successfully treated thousands of patients suffering from chronic illnesses, allergies, skin disorders, and various other health conditions. Her approach emphasizes understanding the root cause of ailments rather than just treating symptoms.</p>
+          <h3>Specialization</h3>
+          <p>Dr. Gumber specializes in:</p>
+          <ul>
+            <li>Chronic disease management</li>
+            <li>Allergy treatments</li>
+            <li>Skin disorders</li>
+            <li>Pediatric Aryudic</li>
+            <li>Women's health</li>
+            <li>Mental health support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Carousel -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5">Patient Testimonials</h2>
+      <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row justify-content-center">
+              <div class="col-md-8">
+                <div class="card">
+                  <div class="card-body text-center">
+                    <p class="card-text">"Dr. Gumber's treatment completely cured my chronic migraines. Her holistic approach and personalized care made all the difference."</p>
+                    <h5 class="card-title">Mrs. Priya Sharma</h5>
+                    <p class="text-muted">Patient for 2 years</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+              <div class="col-md-8">
+                <div class="card">
+                  <div class="card-body text-center">
+                    <p class="card-text">"I was skeptical about Aryudic, but Dr. Gumber proved me wrong. My daughter's eczema is completely gone after her treatment."</p>
+                    <h5 class="card-title">Mr. Rajesh Gupta</h5>
+                    <p class="text-muted">Parent of patient</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+              <div class="col-md-8">
+                <div class="card">
+                  <div class="card-body text-center">
+                    <p class="card-text">"Dr. Kaushik's expertise in Aryudic helped me manage my anxiety without any side effects. Highly recommended!"</p>
+                    <h5 class="card-title">Ms. Anjali Verma</h5>
+                    <p class="text-muted">Patient for 1 year</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </section>
+{% endblock %}
+
+{% block scripts %}
+  <!-- Custom JS -->
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% endblock %}
