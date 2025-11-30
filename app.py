@@ -18,7 +18,12 @@ def book_appointment():
     # Get doctor's WhatsApp number from env
     whatsapp_number = os.getenv('WHATSAPP_NUMBER')
     if not whatsapp_number:
-        return jsonify({'error': 'Doctor phone number not configured'}), 500
+        error_message = (
+            "500 Internal Server Error: The WHATSAPP_NUMBER environment variable is not set. "
+            "Please create a .env file in your project folder and add the line: "
+            "WHATSAPP_NUMBER='+919876543210'"
+        )
+        return error_message, 500
     # Format message
     message = (
         f"*New Appointment Request*\n\n"
@@ -33,6 +38,11 @@ def book_appointment():
     encoded_message = urllib.parse.quote(message)
     whatsapp_url = f"https://wa.me/{whatsapp_number}?text={encoded_message}"
     return jsonify({'whatsapp_url': whatsapp_url})
+
+@app.route('/favicon.ico')
+def favicon():
+    return '', 204
+
 
 @app.route('/')
 def index():

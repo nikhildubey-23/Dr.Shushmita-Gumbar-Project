@@ -117,8 +117,8 @@ if (appointmentForm) {
         const data = await response.json();
 
         if (data.whatsapp_url) {
-          // Open WhatsApp link in new tab
-          window.open(data.whatsapp_url, '_blank');
+          // Redirect to WhatsApp
+          window.location.href = data.whatsapp_url;
 
           // Show confirmation modal
           const modal = new bootstrap.Modal(document.getElementById('confirmationModal'));
